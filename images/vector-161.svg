@@ -1,0 +1,10 @@
+<svg width="440" height="420" viewBox="0 0 440 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0H440V420H0V0ZM95 195C140 120 300 118 345 188C300 258 140 262 95 195Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint0_radial_100_45)"/>
+<defs>
+<radialGradient id="paint0_radial_100_45" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 193.2) scale(264 252)">
+<stop stop-color="#C99A80"/>
+<stop offset="0.55" stop-color="#A8745B"/>
+<stop offset="1" stop-color="#5E3D2F"/>
+</radialGradient>
+</defs>
+</svg>
