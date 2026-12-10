@@ -1,20 +1,4 @@
-/* Add font files for Figtree */
-@font-face {
-  font-family: 'Figtree';
-  src: url('fonts/figtree.woff2') format('woff2'),
-       url('fonts/figtree.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-/* Add font files for JetBrains Mono */
-@font-face {
-  font-family: 'JetBrains Mono';
-  src: url('fonts/jetbrains-mono.woff2') format('woff2'),
-       url('fonts/jetbrains-mono.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
 
 :root {
   --font-family-figtree: 'Figtree', sans-serif;
@@ -1284,16 +1268,16 @@ a.prototype-link {
   width: 100%;
 }
 
-.1-patient-id-scan-1 {
+.patient-id-scan-1 {
 @media (max-width: 1440px) {
-  .1-patient-id-scan-1 {
+  .patient-id-scan-1 {
     padding-left: 24px;
     padding-right: 24px;
   }
 }
 
 @media (max-width: 768px) {
-  .1-patient-id-scan-1 {
+  .patient-id-scan-1 {
     padding-left: 16px;
     padding-right: 16px;
   }
